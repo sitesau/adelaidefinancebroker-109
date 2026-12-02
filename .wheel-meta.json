@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1062,
+  "structure": "umbrella",
+  "slug": "adelaidefinancebroker-109",
+  "project": "finance-broker-adelaide-timeline-35d3a35f47054131defd570a1e91cd",
+  "parent_t1_ref": "adelaidefinancebroker-154",
+  "node_role": "feeder",
+  "money_target": "adelaidefinancebroker.com.au",
+  "primary_kw": "finance broker adelaide timeline",
+  "intended_url": "https://sitesau.github.io/adelaidefinancebroker-109/",
+  "tier": "T2",
+  "writeback_nonce": "3febf992bb5f77a7",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/finance-broker-adelaide-signs-you-need-9d7e77b75ccd70ac4b0e1512/",
+      "anchor": "Finance Broker Adelaide Signs You Need: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
